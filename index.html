@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+</head>
+<body>
+
+  <!-- Header with navbar -->
+  <header id="home">
+    <h1>Tommie's Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- About section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hi! I'm Tommie, a web developer who enjoys building simple and useful websites.</p>
+      <video controls width="400">
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Work section -->
+    <section id="work">
+      <h2>My Work</h2>
+      <article>
+        <h3>Project 1: Tribute Page</h3>
+        <p>A simple tribute page built with HTML.</p>
+      </article>
+      <article>
+        <h3>Project 2: Landing Page</h3>
+        <p>A product landing page built with HTML and CSS.</p>
+      </article>
+    </section>
+
+    <!-- Resume section -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+      <h3>Education</h3>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>School</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025</td>
+            <td>Online Bootcamp</td>
+            <td>Full Stack Web Development</td>
+          </tr>
+          <tr>
+            <td>2022</td>
+            <td>University</td>
+            <td>Computer Science</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact section with form -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Tommie. All rights reserved.</p>
+    <p><a href="#home">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
